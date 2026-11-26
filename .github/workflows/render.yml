@@ -1,0 +1,101 @@
+name: Render Andai Saja (Blender 3D)
+
+on:
+  workflow_dispatch:
+    inputs:
+      blend_file:
+        description: "Path file .blend di repo"
+        required: true
+        default: "scene.blend"
+      audio_file:
+        description: "Path file narasi (mp3/wav) di repo"
+        required: true
+        default: "audio/narator.mp3"
+      total_frames:
+        description: "Jumlah frame (38 detik x 30fps = 1140)"
+        required: true
+        default: "1140"
+      chunks:
+        description: "Jumlah job render paralel"
+        required: true
+        default: "10"
+      output_name:
+        description: "Nama file MP4 akhir (tanpa .mp4)"
+        required: true
+        default: "Andai-Matahari-Padam-3D"
+
+jobs:
+  render:
+    name: Render chunk ${{ matrix.chunk }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    container:
+      image: blendergrid/blender:5.2
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+      - name: Hitung rentang frame chunk ini
+        id: range
+        run: |
+          TOTAL=${{ inputs.total_frames }}
+          CHUNKS=10
+          PER=$(( (TOTAL + CHUNKS - 1) / CHUNKS ))
+          START=$(( ${{ matrix.chunk }} * PER + 1 ))
+          END=$(( START + PER - 1 ))
+          if [ "$END" -gt "$TOTAL" ]; then END=$TOTAL; fi
+          echo "start=$START" >> "$GITHUB_OUTPUT"
+          echo "end=$END" >> "$GITHUB_OUTPUT"
+          echo "Chunk ${{ matrix.chunk }}: frame $START-$END"
+      - name: Render frame
+        run: |
+          mkdir -p frames
+          blender -b "${{ inputs.blend_file }}" \
+            --render-output //frames/frame_#### \
+            --render-format JPEG \
+            -s ${{ steps.range.outputs.start }} \
+            -e ${{ steps.range.outputs.end }} -a
+          ls frames | wc -l
+      - name: Upload frame chunk
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-chunk-${{ matrix.chunk }}
+          path: frames/
+          retention-days: 7
+
+  compose:
+    name: Gabung frame + audio jadi MP4
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Download semua frame
+        uses: actions/download-artifact@v4
+        with:
+          pattern: frames-chunk-*
+          path: frames
+          merge-multiple: true
+      - name: Gabung jadi video 720x1280 + audio
+        run: |
+          ls frames | wc -l
+          ffmpeg -y -framerate 30 -i frames/frame_%04d.jpg \
+            -i "${{ inputs.audio_file }}" \
+            -vf "scale=720:1280:flags=lanczos" \
+            -c:v libx264 -pix_fmt yuv420p -crf 18 \
+            -c:a aac -shortest \
+            "${{ inputs.output_name }}.mp4"
+          ffprobe -v error -show_entries format=duration,size \
+            -of default=noprint_wrappers=1 "${{ inputs.output_name }}.mp4"
+      - name: Upload video final
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-final
+          path: ${{ inputs.output_name }}.mp4
+          retention-days: 30
