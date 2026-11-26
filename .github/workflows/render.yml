@@ -10,9 +10,9 @@ on:
       audio_file:
         description: "Path file narasi (mp3/wav) di repo"
         required: true
-        default: "audio/narator.mp3"
+        default: "narator.mp3"
       total_frames:
-        description: "Jumlah frame (38 detik x 30fps = 1140)"
+        description: "Jumlah frame (38 detik x 30fps = 1140, frame 0-1139)"
         required: true
         default: "1140"
       chunks:
@@ -33,27 +33,32 @@ jobs:
       fail-fast: false
       matrix:
         chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
-    container:
-      image: blendergrid/blender:5.2
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
-      - name: Hitung rentang frame chunk ini
+      - name: Install Blender 5.2 + dependensi
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libgl1 libegl1 libxkbcommon0 libxi6 libxrender1 libsm6 libice6 libxext6 libxfixes3 libglib2.0-0
+          curl -L -o blender.tar.xz https://download.blender.org/release/Blender5.2/blender-5.2.0-linux-x64.tar.xz
+          tar -xf blender.tar.xz
+          ./blender-5.2.0-linux-x64/blender --version
+      - name: Hitung rentang frame chunk ini (frame 0-based)
         id: range
         run: |
           TOTAL=${{ inputs.total_frames }}
           CHUNKS=10
           PER=$(( (TOTAL + CHUNKS - 1) / CHUNKS ))
-          START=$(( ${{ matrix.chunk }} * PER + 1 ))
+          START=$(( ${{ matrix.chunk }} * PER ))
           END=$(( START + PER - 1 ))
-          if [ "$END" -gt "$TOTAL" ]; then END=$TOTAL; fi
+          if [ "$END" -gt "$((TOTAL - 1))" ]; then END=$((TOTAL - 1)); fi
           echo "start=$START" >> "$GITHUB_OUTPUT"
           echo "end=$END" >> "$GITHUB_OUTPUT"
           echo "Chunk ${{ matrix.chunk }}: frame $START-$END"
       - name: Render frame
         run: |
           mkdir -p frames
-          blender -b "${{ inputs.blend_file }}" \
+          ./blender-5.2.0-linux-x64/blender -b "${{ inputs.blend_file }}" \
             --render-output //frames/frame_#### \
             --render-format JPEG \
             -s ${{ steps.range.outputs.start }} \
@@ -67,7 +72,7 @@ jobs:
           retention-days: 7
 
   compose:
-    name: Gabung frame + audio jadi MP4
+    name: Gabung frame + caption + SFX + narasi jadi MP4
     needs: render
     runs-on: ubuntu-latest
     timeout-minutes: 60
@@ -82,12 +87,13 @@ jobs:
           pattern: frames-chunk-*
           path: frames
           merge-multiple: true
-      - name: Gabung jadi video 720x1280 + audio
+      - name: Gabung jadi video 720x1280 + caption + audio
         run: |
           ls frames | wc -l
-          ffmpeg -y -framerate 30 -i frames/frame_%04d.jpg \
-            -i "${{ inputs.audio_file }}" \
-            -vf "scale=720:1280:flags=lanczos" \
+          ffmpeg -y -start_number 0 -framerate 30 -i frames/frame_%04d.jpg \
+            -i "${{ inputs.audio_file }}" -i sfx.wav \
+            -filter_complex "[0:v]scale=720:1280:flags=lanczos,subtitles=captions.ass:fontsdir=.[v];[1:a][2:a]amix=inputs=2:duration=longest[a]" \
+            -map "[v]" -map "[a]" \
             -c:v libx264 -pix_fmt yuv420p -crf 18 \
             -c:a aac -shortest \
             "${{ inputs.output_name }}.mp4"
