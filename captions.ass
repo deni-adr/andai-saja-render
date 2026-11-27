@@ -10,35 +10,35 @@ Style: Default,Montserrat ExtraBold,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H000000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.81,Default,,0,0,0,,Bumi jadi {\c&H00D4FF&}BOLA{\c} {\c&H00D4FF&}ES{\c}
-Dialogue: 0,0:00:00.82,0:00:01.74,Default,,0,0,0,,dalam 1 {\c&H00D4FF&}MINGGU!!{\c}
-Dialogue: 0,0:00:02.14,0:00:03.13,Default,,0,0,0,,Itulah yang terjadi jika
-Dialogue: 0,0:00:03.14,0:00:03.86,Default,,0,0,0,,Matahari {\c&H00D4FF&}PADAM.{\c}
-Dialogue: 0,0:00:04.34,0:00:05.33,Default,,0,0,0,,Cahaya terakhir sampai
-Dialogue: 0,0:00:05.34,0:00:06.26,Default,,0,0,0,,dalam {\c&H00D4FF&}8{\c} menit
-Dialogue: 0,0:00:06.28,0:00:07.23,Default,,0,0,0,,{\c&H00D4FF&}20{\c} detik.
-Dialogue: 0,0:00:07.24,0:00:07.92,Default,,0,0,0,,Setelah itu,
-Dialogue: 0,0:00:08.34,0:00:08.98,Default,,0,0,0,,gelap total.
-Dialogue: 0,0:00:09.42,0:00:10.72,Default,,0,0,0,,Tanpa gravitasi Matahari,
-Dialogue: 0,0:00:11.32,0:00:12.01,Default,,0,0,0,,Bumi terlempar lurus
-Dialogue: 0,0:00:12.02,0:00:12.60,Default,,0,0,0,,ke angkasa,
-Dialogue: 0,0:00:13.12,0:00:14.23,Default,,0,0,0,,{\c&H00D4FF&}107{\c} ribu kilometer
-Dialogue: 0,0:00:14.24,0:00:15.21,Default,,0,0,0,,per jam.
-Dialogue: 0,0:00:15.22,0:00:16.71,Default,,0,0,0,,Dalam seminggu, suhu
-Dialogue: 0,0:00:16.72,0:00:17.12,Default,,0,0,0,,turun di
-Dialogue: 0,0:00:17.54,0:00:18.50,Default,,0,0,0,,bawah nol.
-Dialogue: 0,0:00:19.04,0:00:21.35,Default,,0,0,0,,Setahun kemudian, minus
-Dialogue: 0,0:00:21.36,0:00:22.57,Default,,0,0,0,,{\c&H00D4FF&}73{\c} derajat.
-Dialogue: 0,0:00:22.58,0:00:23.09,Default,,0,0,0,,Fotosintesis berhenti.
-Dialogue: 0,0:00:23.10,0:00:24.55,Default,,0,0,0,,Tanaman mati dalam
-Dialogue: 0,0:00:24.56,0:00:25.67,Default,,0,0,0,,hitungan minggu.
-Dialogue: 0,0:00:25.68,0:00:26.46,Default,,0,0,0,,Makanan habis.
-Dialogue: 0,0:00:27.00,0:00:27.55,Default,,0,0,0,,Satu-satunya harapan:
-Dialogue: 0,0:00:27.56,0:00:28.17,Default,,0,0,0,,panas bumi
-Dialogue: 0,0:00:28.18,0:00:29.27,Default,,0,0,0,,dan nuklir.
-Dialogue: 0,0:00:29.28,0:00:30.89,Default,,0,0,0,,Islandia sudah membuktikannya,
-Dialogue: 0,0:00:30.90,0:00:31.93,Default,,0,0,0,,{\c&H00D4FF&}87{\c} persen rumahnya
-Dialogue: 0,0:00:31.94,0:00:33.12,Default,,0,0,0,,dipanaskan panas bumi.
-Dialogue: 0,0:00:33.46,0:00:34.79,Default,,0,0,0,,Kamu pilih: {\c&H00D4FF&}BAWAH{\c}
-Dialogue: 0,0:00:34.80,0:00:35.90,Default,,0,0,0,,{\c&H00D4FF&}TANAH{\c} atau {\c&H00D4FF&}ISLANDIA?{\c}
-Dialogue: 0,0:00:36.44,0:00:36.78,Default,,0,0,0,,{\c&H00D4FF&}Komen.{\c}
+Dialogue: 0,0:00:00.00,0:00:00.58,Default,,0,0,0,,{\c&H00D4FF&}ADA{\c} {\c&H00D4FF&}DUA{\c} {\c&H00D4FF&}KAMU{\c}
+Dialogue: 0,0:00:00.59,0:00:01.07,Default,,0,0,0,,di {\c&H00D4FF&}dunia!!{\c}
+Dialogue: 0,0:00:01.08,0:00:01.98,Default,,0,0,0,,Itulah yang terjadi
+Dialogue: 0,0:00:01.99,0:00:02.79,Default,,0,0,0,,jika manusia bisa
+Dialogue: 0,0:00:02.80,0:00:04.32,Default,,0,0,0,,dikloning. Caranya
+Dialogue: 0,0:00:04.33,0:00:05.78,Default,,0,0,0,,sudah terbukti sejak
+Dialogue: 0,0:00:05.79,0:00:07.32,Default,,0,0,0,,{\c&H00D4FF&}1996:{\c} domba {\c&H00D4FF&}Dolly,{\c}
+Dialogue: 0,0:00:07.76,0:00:09.45,Default,,0,0,0,,satu-satunya yang berhasil
+Dialogue: 0,0:00:09.46,0:00:10.80,Default,,0,0,0,,dari {\c&H00D4FF&}277{\c} percobaan.
+Dialogue: 0,0:00:11.02,0:00:11.98,Default,,0,0,0,,Tapi kloninganmu {\c&H00D4FF&}BUKAN{\c}
+Dialogue: 0,0:00:11.99,0:00:12.90,Default,,0,0,0,,kamu. Dia
+Dialogue: 0,0:00:12.91,0:00:13.96,Default,,0,0,0,,tidak punya {\c&H00D4FF&}ingatanmu,{\c}
+Dialogue: 0,0:00:14.34,0:00:14.93,Default,,0,0,0,,tidak tahu masa
+Dialogue: 0,0:00:14.94,0:00:16.28,Default,,0,0,0,,lalumu. Dia lahir
+Dialogue: 0,0:00:16.29,0:00:17.61,Default,,0,0,0,,sebagai bayi, butuh
+Dialogue: 0,0:00:17.62,0:00:18.41,Default,,0,0,0,,{\c&H00D4FF&}20{\c} tahun untuk
+Dialogue: 0,0:00:18.42,0:00:19.56,Default,,0,0,0,,dewasa. Bahkan
+Dialogue: 0,0:00:19.57,0:00:20.60,Default,,0,0,0,,sidik jarinya beda.
+Dialogue: 0,0:00:20.94,0:00:21.92,Default,,0,0,0,,Sampai hari ini,
+Dialogue: 0,0:00:22.30,0:00:22.87,Default,,0,0,0,,belum ada satu
+Dialogue: 0,0:00:22.88,0:00:23.57,Default,,0,0,0,,pun manusia hasil
+Dialogue: 0,0:00:23.58,0:00:24.56,Default,,0,0,0,,kloning yang terbukti.
+Dialogue: 0,0:00:25.08,0:00:26.07,Default,,0,0,0,,Dan mengkloning manusia
+Dialogue: 0,0:00:26.08,0:00:26.70,Default,,0,0,0,,dilarang di {\c&H00D4FF&}46{\c}
+Dialogue: 0,0:00:26.71,0:00:28.15,Default,,0,0,0,,negara. Tapi kloning
+Dialogue: 0,0:00:28.16,0:00:28.80,Default,,0,0,0,,untuk obat bisa
+Dialogue: 0,0:00:28.81,0:00:29.75,Default,,0,0,0,,menumbuhkan organ baru
+Dialogue: 0,0:00:29.76,0:00:30.60,Default,,0,0,0,,dari selmu sendiri,
+Dialogue: 0,0:00:31.10,0:00:31.96,Default,,0,0,0,,tanpa ditolak tubuh.
+Dialogue: 0,0:00:32.30,0:00:33.39,Default,,0,0,0,,Kamu pilih: {\c&H00D4FF&}PUNYA{\c}
+Dialogue: 0,0:00:33.40,0:00:34.31,Default,,0,0,0,,{\c&H00D4FF&}KEMBARAN{\c} atau {\c&H00D4FF&}ORGAN{\c}
+Dialogue: 0,0:00:34.32,0:00:35.44,Default,,0,0,0,,{\c&H00D4FF&}BARU?{\c} {\c&H00D4FF&}Komen.{\c}
