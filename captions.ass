@@ -10,32 +10,34 @@ Style: Default,Montserrat ExtraBold,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H000000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:01.42,Default,,0,0,0,,Kamu baru {\c&H00D4FF&}PENSIUN{\c} di umur {\c&H00D4FF&}140!!{\c}
-Dialogue: 0,0:00:01.94,0:00:02.97,Default,,0,0,0,,Itulah yang terjadi jika
-Dialogue: 0,0:00:02.98,0:00:03.85,Default,,0,0,0,,manusia hidup {\c&H00D4FF&}200{\c}
-Dialogue: 0,0:00:03.86,0:00:05.33,Default,,0,0,0,,TAHUN. Manusia tertua
-Dialogue: 0,0:00:05.34,0:00:06.23,Default,,0,0,0,,tercatat hanya sampai
-Dialogue: 0,0:00:06.24,0:00:07.52,Default,,0,0,0,,{\c&H00D4FF&}122{\c} tahun,
-Dialogue: 0,0:00:07.86,0:00:08.94,Default,,0,0,0,,sel kita punya batas,
-Dialogue: 0,0:00:09.22,0:00:10.07,Default,,0,0,0,,telomernya memendek tiap
-Dialogue: 0,0:00:10.08,0:00:10.90,Default,,0,0,0,,membelah lalu berhenti,
-Dialogue: 0,0:00:11.32,0:00:12.43,Default,,0,0,0,,dan enzim pemanjangnya dipakai
-Dialogue: 0,0:00:12.44,0:00:13.24,Default,,0,0,0,,sel kanker.
-Dialogue: 0,0:00:13.34,0:00:14.40,Default,,0,0,0,,Tapi alam membuktikannya,
-Dialogue: 0,0:00:14.88,0:00:15.69,Default,,0,0,0,,paus bowhead hidup
-Dialogue: 0,0:00:15.70,0:00:16.80,Default,,0,0,0,,lebih dari {\c&H00D4FF&}200{\c} tahun,
-Dialogue: 0,0:00:17.18,0:00:18.25,Default,,0,0,0,,hiu Greenland sampai {\c&H00D4FF&}392{\c}
-Dialogue: 0,0:00:18.26,0:00:20.04,Default,,0,0,0,,tahun. Kalau begitu,
-Dialogue: 0,0:00:20.54,0:00:21.43,Default,,0,0,0,,krisis paruh baya pindah
-Dialogue: 0,0:00:21.44,0:00:22.24,Default,,0,0,0,,ke umur {\c&H00D4FF&}100,{\c}
-Dialogue: 0,0:00:22.56,0:00:23.90,Default,,0,0,0,,kamu ganti profesi {\c&H00D4FF&}5{\c} kali,
-Dialogue: 0,0:00:24.30,0:00:25.51,Default,,0,0,0,,pernikahanmu bertahan {\c&H00D4FF&}150{\c}
-Dialogue: 0,0:00:25.52,0:00:27.06,Default,,0,0,0,,tahun. Paling berat:
-Dialogue: 0,0:00:27.18,0:00:28.47,Default,,0,0,0,,{\c&H00D4FF&}6{\c} generasi hidup bersamaan,
-Dialogue: 0,0:00:28.48,0:00:29.61,Default,,0,0,0,,Bumi sesak sampai
-Dialogue: 0,0:00:29.62,0:00:30.74,Default,,0,0,0,,{\c&H00D4FF&}20{\c} miliar manusia.
-Dialogue: 0,0:00:31.02,0:00:32.27,Default,,0,0,0,,Ilmuwan bisa bekerja {\c&H00D4FF&}150{\c}
-Dialogue: 0,0:00:32.28,0:00:33.68,Default,,0,0,0,,tahun untuk satu masalah.
-Dialogue: 0,0:00:34.08,0:00:34.88,Default,,0,0,0,,Kamu pilih:
-Dialogue: 0,0:00:34.96,0:00:35.89,Default,,0,0,0,,{\c&H00D4FF&}HIDUP{\c} {\c&H00D4FF&}200{\c} {\c&H00D4FF&}TAHUN{\c} atau
-Dialogue: 0,0:00:35.90,0:00:37.76,Default,,0,0,0,,{\c&H00D4FF&}TETAP{\c} {\c&H00D4FF&}80{\c} {\c&H00D4FF&}TAHUN?{\c} {\c&H00D4FF&}Komen.{\c}
+Dialogue: 0,0:00:00.00,0:00:00.88,Default,,0,0,0,,Kasurmu bakal {\c&H00D4FF&}PUNAH!!{\c}
+Dialogue: 0,0:00:01.30,0:00:02.21,Default,,0,0,0,,Itulah yang terjadi jika
+Dialogue: 0,0:00:02.22,0:00:03.40,Default,,0,0,0,,manusia nggak pernah tidur.
+Dialogue: 0,0:00:03.74,0:00:04.63,Default,,0,0,0,,Memang kamu dapat bonus
+Dialogue: 0,0:00:04.64,0:00:05.65,Default,,0,0,0,,sekitar {\c&H00D4FF&}25{\c} tahun
+Dialogue: 0,0:00:05.66,0:00:07.01,Default,,0,0,0,,waktu sadar. Tapi
+Dialogue: 0,0:00:07.02,0:00:08.41,Default,,0,0,0,,tanpa batas tidur, jam
+Dialogue: 0,0:00:08.42,0:00:09.41,Default,,0,0,0,,kerja gampang melar dan bisnis
+Dialogue: 0,0:00:09.42,0:00:10.36,Default,,0,0,0,,kasur bisa rontok,
+Dialogue: 0,0:00:10.74,0:00:11.68,Default,,0,0,0,,toko kasur tutup semua.
+Dialogue: 0,0:00:12.12,0:00:13.49,Default,,0,0,0,,Anehnya, terjaga {\c&H00D4FF&}24{\c}
+Dialogue: 0,0:00:13.50,0:00:14.61,Default,,0,0,0,,jam cuma nambah sekitar
+Dialogue: 0,0:00:14.62,0:00:15.97,Default,,0,0,0,,{\c&H00D4FF&}134{\c} kalori—setara
+Dialogue: 0,0:00:15.98,0:00:16.98,Default,,0,0,0,,dua lembar roti tawar,
+Dialogue: 0,0:00:17.34,0:00:18.32,Default,,0,0,0,,bukan makan dua kali lipat.
+Dialogue: 0,0:00:18.76,0:00:19.89,Default,,0,0,0,,Cuma dua lembar, padahal
+Dialogue: 0,0:00:19.90,0:00:20.73,Default,,0,0,0,,kamu sudah terjaga
+Dialogue: 0,0:00:20.74,0:00:22.06,Default,,0,0,0,,seharian penuh tanpa henti.
+Dialogue: 0,0:00:22.50,0:00:23.93,Default,,0,0,0,,Masalahnya, tanpa tidur
+Dialogue: 0,0:00:23.94,0:00:24.77,Default,,0,0,0,,koneksi otak menumpuk
+Dialogue: 0,0:00:24.78,0:00:25.65,Default,,0,0,0,,dan otak maksa 'cuci
+Dialogue: 0,0:00:25.66,0:00:26.78,Default,,0,0,0,,bersih' lewat momen bengong.
+Dialogue: 0,0:00:27.04,0:00:28.22,Default,,0,0,0,,Otakmu dibilas bersih,
+Dialogue: 0,0:00:28.56,0:00:29.51,Default,,0,0,0,,tapi kamu bengong tanpa
+Dialogue: 0,0:00:29.52,0:00:30.82,Default,,0,0,0,,sadar sama sekali di tengah jalan.
+Dialogue: 0,0:00:31.16,0:00:32.14,Default,,0,0,0,,Kalau tidur dihapus,
+Dialogue: 0,0:00:32.40,0:00:33.23,Default,,0,0,0,,waktumu bakal kepakai
+Dialogue: 0,0:00:33.24,0:00:34.14,Default,,0,0,0,,{\c&H00D4FF&}main{\c} atau {\c&H00D4FF&}lembur?{\c}
+Dialogue: 0,0:00:34.42,0:00:35.26,Default,,0,0,0,,{\c&H00D4FF&}Komen{\c} di bawah!
+Dialogue: 0,0:00:35.36,0:00:36.23,Default,,0,0,0,,{\c&H00D4FF&}Pilih{\c} sekarang dan komen
+Dialogue: 0,0:00:36.24,0:00:37.30,Default,,0,0,0,,jawabanmu di bawah ini!
