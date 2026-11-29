@@ -10,10 +10,8 @@ Style: Default,Montserrat ExtraBold,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H000000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:02.98,Default,,0,0,0,,{\c&H00D4FF&}LOGIKA{\c} {\c&H00D4FF&}BUBAR{\c}
-Dialogue: 0,0:00:03.40,0:00:05.96,Default,,0,0,0,,{\c&H00D4FF&}SABUK{\c} TERIKAT
-Dialogue: 0,0:00:06.30,0:00:08.98,Default,,0,0,0,,LEPAS {\c&H00D4FF&}LOGAM{\c}
-Dialogue: 0,0:00:09.42,0:00:12.66,Default,,0,0,0,,{\c&H00D4FF&}DARAH{\c} IKUT {\c&H00D4FF&}TERTARIK{\c}
-Dialogue: 0,0:00:13.06,0:00:16.16,Default,,0,0,0,,{\c&H00D4FF&}TARIKAN{\c} TAK {\c&H00D4FF&}TERHENTIKAN{\c}
-Dialogue: 0,0:00:16.60,0:00:20.20,Default,,0,0,0,,{\c&H00D4FF&}DUA{\c} {\c&H00D4FF&}PILIHAN{\c}
-Dialogue: 0,0:00:20.66,0:00:25.58,Default,,0,0,0,,{\c&H00D4FF&}A{\c} ATAU {\c&H00D4FF&}B?{\c} {\c&H00D4FF&}KOMEN!{\c}
+Dialogue: 0,0:00:00.00,0:00:07.62,Default,,0,0,0,,{\c&H00D4FF&}ANGIN{\c} JADI {\c&H00D4FF&}JALANAN?!{\c}
+Dialogue: 0,0:00:07.92,0:00:16.62,Default,,0,0,0,,{\c&H00D4FF&}MENDAKI{\c} TANPA {\c&H00D4FF&}TANGGA{\c}
+Dialogue: 0,0:00:16.90,0:00:25.68,Default,,0,0,0,,{\c&H00D4FF&}AWAN{\c} LICIN & {\c&H00D4FF&}DINGIN!{\c}
+Dialogue: 0,0:00:25.68,0:00:34.56,Default,,0,0,0,,DI {\c&H00D4FF&}PUNCAK{\c} {\c&H00D4FF&}AWAN!{\c}
+Dialogue: 0,0:00:34.94,0:00:41.78,Default,,0,0,0,,{\c&H00D4FF&}ANGIN{\c} KOTA VS\N{\c&H00D4FF&}AWAN{\c} {\c&H00D4FF&}DINGIN?{\c}
