@@ -12,44 +12,46 @@ Style: Popup,Montserrat ExtraBold,34,&H000000FF&,&H000000FF&,&H00000000,&H000000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.02,0:00:00.37,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}3{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:00.37,0:00:00.72,Default,,0,0,0,,{\c&H00D4FF&}3{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}HATI{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:00.72,0:00:01.07,Default,,0,0,0,,{\c&H00D4FF&}3{\c} {\c&H00D4FF&}HATI{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:01.07,0:00:01.42,Default,,0,0,0,,{\c&H00D4FF&}3{\c} {\c&H00D4FF&}HATI{\c} = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}3{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:01.42,0:00:06.66,Default,,0,0,0,,{\c&H00D4FF&}3{\c} {\c&H00D4FF&}HATI{\c} = {\c&H00D4FF&}3{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}NYAWA{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:06.90,0:00:07.25,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}HATI{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:07.25,0:00:07.60,Default,,0,0,0,,{\c&H00D4FF&}HATI{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}1{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:07.60,0:00:15.38,Default,,0,0,0,,{\c&H00D4FF&}HATI{\c} 1 {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H000000FF&}PECAH!{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:15.56,0:00:15.91,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}LIBURAN{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:15.91,0:00:16.26,Default,,0,0,0,,{\c&H00D4FF&}LIBURAN{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}AYAH{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:16.26,0:00:24.80,Default,,0,0,0,,{\c&H00D4FF&}LIBURAN{\c} AYAH {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H000000FF&}LENYAP{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:24.94,0:00:25.29,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}LIKE{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:25.29,0:00:25.64,Default,,0,0,0,,{\c&H00D4FF&}LIKE{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:25.64,0:00:25.99,Default,,0,0,0,,{\c&H00D4FF&}LIKE{\c} = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}1{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:25.99,0:00:31.10,Default,,0,0,0,,{\c&H00D4FF&}LIKE{\c} = 1 {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}PELINDUNG{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:31.24,0:00:31.59,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H000000FF&}0/3{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:31.59,0:00:31.94,Default,,0,0,0,,{\c&H000000FF&}0/3{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}HATI{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:31.94,0:00:38.68,Default,,0,0,0,,{\c&H000000FF&}0/3{\c} HATI {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}TERSISA{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:38.86,0:00:39.21,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KITA...{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:39.21,0:00:39.56,Default,,0,0,0,,{\c&H00D4FF&}KITA...{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KENAL?{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:39.56,0:00:39.91,Default,,0,0,0,,{\c&H00D4FF&}KITA...{\c} {\c&H00D4FF&}KENAL?{\c}\N{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}3{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:39.91,0:00:40.26,Default,,0,0,0,,{\c&H00D4FF&}KITA...{\c} {\c&H00D4FF&}KENAL?{\c}\N3 {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}HATI{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:40.26,0:00:40.61,Default,,0,0,0,,{\c&H00D4FF&}KITA...{\c} {\c&H00D4FF&}KENAL?{\c}\N3 HATI {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}GAMPANG{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:40.61,0:00:40.96,Default,,0,0,0,,{\c&H00D4FF&}KITA...{\c} {\c&H00D4FF&}KENAL?{\c}\N3 HATI {\c&H00D4FF&}GAMPANG{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}LUPA{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:40.96,0:00:41.31,Default,,0,0,0,,{\c&H00D4FF&}KITA...{\c} {\c&H00D4FF&}KENAL?{\c}\N3 HATI {\c&H00D4FF&}GAMPANG{\c} {\c&H00D4FF&}LUPA{\c}\N{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}ATAU{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:41.31,0:00:41.66,Default,,0,0,0,,{\c&H00D4FF&}KITA...{\c} {\c&H00D4FF&}KENAL?{\c}\N3 HATI {\c&H00D4FF&}GAMPANG{\c} {\c&H00D4FF&}LUPA{\c}\NATAU {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}1{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:41.66,0:00:42.01,Default,,0,0,0,,{\c&H00D4FF&}KITA...{\c} {\c&H00D4FF&}KENAL?{\c}\N3 HATI {\c&H00D4FF&}GAMPANG{\c} {\c&H00D4FF&}LUPA{\c}\NATAU 1 {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}HATI{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:42.01,0:00:48.28,Default,,0,0,0,,{\c&H00D4FF&}KITA...{\c} {\c&H00D4FF&}KENAL?{\c}\N3 HATI {\c&H00D4FF&}GAMPANG{\c} {\c&H00D4FF&}LUPA{\c}\NATAU 1 HATI {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}ABADI{\c}{\fscx100\fscy100}
-Dialogue: 1,0:00:00.02,0:00:06.66,HUD,,0,0,0,,HATI: 3/3  |  KENANGAN TERHAPUS: 0
-Dialogue: 1,0:00:06.90,0:00:10.74,HUD,,0,0,0,,HATI: 3/3
-Dialogue: 1,0:00:10.74,0:00:15.38,HUD,,0,0,0,,HATI: 2/3
-Dialogue: 1,0:00:15.56,0:00:19.16,HUD,,0,0,0,,HATI: 2/3
-Dialogue: 1,0:00:19.16,0:00:24.80,HUD,,0,0,0,,HATI: 1/3
-Dialogue: 1,0:00:24.94,0:00:31.10,HUD,,0,0,0,,HATI TERAKHIR: 1/3
-Dialogue: 1,0:00:31.24,0:00:36.26,HUD,,0,0,0,,HATI: 1/3
-Dialogue: 1,0:00:36.26,0:00:38.68,HUD,,0,0,0,,HATI: 0/3
-Dialogue: 1,0:00:38.86,0:00:47.60,HUD,,0,0,0,,HATI: 0/3  |  KENANGAN: KOSONG
-Dialogue: 1,0:00:47.60,0:00:48.28,HUD,,0,0,0,,HATI: 3/3  |  KENANGAN TERHAPUS: 0
-Dialogue: 2,0:00:10.74,0:00:13.00,Popup,,0,0,0,,KENANGAN HILANG: ULANG TAHUN KE-10
-Dialogue: 2,0:00:19.16,0:00:21.50,Popup,,0,0,0,,KENANGAN HILANG: LIBURAN BERSAMA AYAH
-Dialogue: 2,0:00:36.26,0:00:38.68,Popup,,0,0,0,,KENANGAN HILANG: SEMUA MASA KECIL
+Dialogue: 0,0:00:00.02,0:00:00.37,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}BUANG{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:00.37,0:00:00.72,Default,,0,0,0,,{\c&H00D4FF&}BUANG{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}SAMPAH{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:00.72,0:00:01.07,Default,,0,0,0,,{\c&H00D4FF&}BUANG{\c} SAMPAH {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:01.07,0:00:01.42,Default,,0,0,0,,{\c&H00D4FF&}BUANG{\c} SAMPAH = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}JADI{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:01.42,0:00:09.96,Default,,0,0,0,,{\c&H00D4FF&}BUANG{\c} SAMPAH = JADI {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}BISUL{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:10.12,0:00:10.47,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}BUKAN{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:10.47,0:00:16.92,Default,,0,0,0,,BUKAN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KEBETULAN!{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:17.12,0:00:17.47,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}SATU{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:17.47,0:00:17.82,Default,,0,0,0,,SATU {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}KOTA{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:17.82,0:00:24.18,Default,,0,0,0,,SATU KOTA {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}PANIK{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:24.40,0:00:24.75,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}AKAL-AKALAN{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:24.75,0:00:35.50,Default,,0,0,0,,AKAL-AKALAN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}GAGAL{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:35.70,0:00:36.05,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}KARUNG{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:36.05,0:00:36.40,Default,,0,0,0,,KARUNG {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}SIAP{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:36.40,0:00:42.40,Default,,0,0,0,,KARUNG SIAP {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H000000FF&}TUMPAH!{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:42.58,0:00:42.93,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}NOLONG{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:42.93,0:00:43.28,Default,,0,0,0,,NOLONG {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:43.28,0:00:43.63,Default,,0,0,0,,NOLONG = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}BISUL{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:43.63,0:00:49.48,Default,,0,0,0,,NOLONG = BISUL {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}HILANG{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:49.62,0:00:49.97,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}KENA{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:49.97,0:00:50.32,Default,,0,0,0,,KENA {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}ATURAN{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:50.32,0:00:55.60,Default,,0,0,0,,KENA ATURAN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}SENDIRI!{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:55.60,0:00:55.95,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KABUR{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:55.95,0:00:56.30,Default,,0,0,0,,{\c&H00D4FF&}KABUR{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}ATAU{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:56.30,0:01:02.92,Default,,0,0,0,,{\c&H00D4FF&}KABUR{\c} ATAU {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}TOLONG?{\c}{\fscx100\fscy100}
+Dialogue: 1,0:00:00.02,0:00:09.30,HUD,,0,0,0,,BISUL: 0
+Dialogue: 1,0:00:09.30,0:00:15.40,HUD,,0,0,0,,BISUL: 1
+Dialogue: 1,0:00:15.40,0:00:27.44,HUD,,0,0,0,,BISUL: 2
+Dialogue: 1,0:00:27.44,0:00:30.20,HUD,,0,0,0,,BISUL: 3
+Dialogue: 1,0:00:30.20,0:00:47.30,HUD,,0,0,0,,BISUL: 2
+Dialogue: 1,0:00:47.30,0:00:48.30,HUD,,0,0,0,,BISUL: 1
+Dialogue: 1,0:00:48.30,0:00:54.95,HUD,,0,0,0,,BISUL: 0
+Dialogue: 1,0:00:54.95,0:01:02.92,HUD,,0,0,0,,BISUL: 1
+Dialogue: 2,0:00:09.30,0:00:11.00,Popup,,0,0,0,,+1 BISUL!
+Dialogue: 2,0:00:15.40,0:00:17.00,Popup,,0,0,0,,+1 BISUL!
+Dialogue: 2,0:00:20.72,0:00:22.50,Popup,,0,0,0,,WARGA: +1 BISUL!  -1 BISUL!
+Dialogue: 2,0:00:27.44,0:00:29.00,Popup,,0,0,0,,+1 BISUL!
+Dialogue: 2,0:00:30.20,0:00:31.50,Popup,,0,0,0,,-1 BISUL!
+Dialogue: 2,0:00:31.00,0:00:33.56,Popup,,0,0,0,,LIKE + KOMEN 'BERSIH'
+Dialogue: 2,0:00:37.12,0:00:39.36,Popup,,0,0,0,,TEMAN: BISUL 12!
+Dialogue: 2,0:00:47.30,0:00:48.30,Popup,,0,0,0,,-1 BISUL!
+Dialogue: 2,0:00:48.30,0:00:49.48,Popup,,0,0,0,,-1 BISUL!  BISUL: 0
+Dialogue: 2,0:00:54.95,0:00:56.50,Popup,,0,0,0,,+1 BISUL!
