@@ -12,46 +12,40 @@ Style: Popup,Montserrat ExtraBold,34,&H000000FF&,&H000000FF&,&H00000000,&H000000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.02,0:00:00.37,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}BUANG{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:00.37,0:00:00.72,Default,,0,0,0,,{\c&H00D4FF&}BUANG{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}SAMPAH{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:00.72,0:00:01.07,Default,,0,0,0,,{\c&H00D4FF&}BUANG{\c} SAMPAH {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:01.07,0:00:01.42,Default,,0,0,0,,{\c&H00D4FF&}BUANG{\c} SAMPAH = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}JADI{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:01.42,0:00:09.96,Default,,0,0,0,,{\c&H00D4FF&}BUANG{\c} SAMPAH = JADI {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}BISUL{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:10.12,0:00:10.47,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}BUKAN{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:10.47,0:00:16.92,Default,,0,0,0,,BUKAN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KEBETULAN!{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:17.12,0:00:17.47,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}SATU{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:17.47,0:00:17.82,Default,,0,0,0,,SATU {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}KOTA{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:17.82,0:00:24.18,Default,,0,0,0,,SATU KOTA {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}PANIK{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:24.40,0:00:24.75,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}AKAL-AKALAN{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:24.75,0:00:35.50,Default,,0,0,0,,AKAL-AKALAN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}GAGAL{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:35.70,0:00:36.05,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}KARUNG{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:36.05,0:00:36.40,Default,,0,0,0,,KARUNG {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}SIAP{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:36.40,0:00:42.40,Default,,0,0,0,,KARUNG SIAP {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H000000FF&}TUMPAH!{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:42.58,0:00:42.93,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}NOLONG{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:42.93,0:00:43.28,Default,,0,0,0,,NOLONG {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:43.28,0:00:43.63,Default,,0,0,0,,NOLONG = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}BISUL{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:43.63,0:00:49.48,Default,,0,0,0,,NOLONG = BISUL {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}HILANG{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:49.62,0:00:49.97,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}KENA{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:49.97,0:00:50.32,Default,,0,0,0,,KENA {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}ATURAN{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:50.32,0:00:55.60,Default,,0,0,0,,KENA ATURAN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}SENDIRI!{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:55.60,0:00:55.95,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KABUR{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:55.95,0:00:56.30,Default,,0,0,0,,{\c&H00D4FF&}KABUR{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}ATAU{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:56.30,0:01:02.92,Default,,0,0,0,,{\c&H00D4FF&}KABUR{\c} ATAU {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}TOLONG?{\c}{\fscx100\fscy100}
-Dialogue: 1,0:00:00.02,0:00:09.30,HUD,,0,0,0,,BISUL: 0
-Dialogue: 1,0:00:09.30,0:00:15.40,HUD,,0,0,0,,BISUL: 1
-Dialogue: 1,0:00:15.40,0:00:27.44,HUD,,0,0,0,,BISUL: 2
-Dialogue: 1,0:00:27.44,0:00:30.20,HUD,,0,0,0,,BISUL: 3
-Dialogue: 1,0:00:30.20,0:00:47.30,HUD,,0,0,0,,BISUL: 2
-Dialogue: 1,0:00:47.30,0:00:48.30,HUD,,0,0,0,,BISUL: 1
-Dialogue: 1,0:00:48.30,0:00:54.95,HUD,,0,0,0,,BISUL: 0
-Dialogue: 1,0:00:54.95,0:01:02.92,HUD,,0,0,0,,BISUL: 1
-Dialogue: 2,0:00:09.30,0:00:11.00,Popup,,0,0,0,,+1 BISUL!
-Dialogue: 2,0:00:15.40,0:00:17.00,Popup,,0,0,0,,+1 BISUL!
-Dialogue: 2,0:00:20.72,0:00:22.50,Popup,,0,0,0,,WARGA: +1 BISUL!  -1 BISUL!
-Dialogue: 2,0:00:27.44,0:00:29.00,Popup,,0,0,0,,+1 BISUL!
-Dialogue: 2,0:00:30.20,0:00:31.50,Popup,,0,0,0,,-1 BISUL!
-Dialogue: 2,0:00:31.00,0:00:33.56,Popup,,0,0,0,,LIKE + KOMEN 'BERSIH'
-Dialogue: 2,0:00:37.12,0:00:39.36,Popup,,0,0,0,,TEMAN: BISUL 12!
-Dialogue: 2,0:00:47.30,0:00:48.30,Popup,,0,0,0,,-1 BISUL!
-Dialogue: 2,0:00:48.30,0:00:49.48,Popup,,0,0,0,,-1 BISUL!  BISUL: 0
-Dialogue: 2,0:00:54.95,0:00:56.50,Popup,,0,0,0,,+1 BISUL!
+Dialogue: 0,0:00:00.00,0:00:00.35,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KAKI{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:00.35,0:00:00.70,Default,,0,0,0,,{\c&H00D4FF&}KAKI{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KIRI{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:00.70,0:00:01.05,Default,,0,0,0,,{\c&H00D4FF&}KAKI{\c} {\c&H00D4FF&}KIRI{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:01.05,0:00:01.40,Default,,0,0,0,,{\c&H00D4FF&}KAKI{\c} {\c&H00D4FF&}KIRI{\c} = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}GATAL{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:01.40,0:00:07.54,Default,,0,0,0,,{\c&H00D4FF&}KAKI{\c} {\c&H00D4FF&}KIRI{\c} = {\c&H00D4FF&}GATAL{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}PARAH!{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:07.68,0:00:08.03,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}BUKAN{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:08.03,0:00:13.98,Default,,0,0,0,,BUKAN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KEBETULAN!{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:14.16,0:00:14.51,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}KANAN{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:14.51,0:00:14.86,Default,,0,0,0,,KANAN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}AMAN,{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:14.86,0:00:15.21,Default,,0,0,0,,KANAN {\c&H00D4FF&}AMAN,{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}KIRI{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:15.21,0:00:22.30,Default,,0,0,0,,KANAN {\c&H00D4FF&}AMAN,{\c} KIRI {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H000000FF&}BAHAYA{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:22.54,0:00:22.89,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}GATAL{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:22.89,0:00:23.24,Default,,0,0,0,,GATAL {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}BIKIN{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:23.24,0:00:29.18,Default,,0,0,0,,GATAL BIKIN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}TERSENDAT!{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:29.38,0:00:29.73,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}TINGGAL{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:29.73,0:00:30.08,Default,,0,0,0,,TINGGAL {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}SATU{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:30.08,0:00:30.43,Default,,0,0,0,,TINGGAL {\c&H00D4FF&}SATU{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}PINTU{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:30.43,0:00:35.42,Default,,0,0,0,,TINGGAL {\c&H00D4FF&}SATU{\c} {\c&H00D4FF&}PINTU{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}LAGI!{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:35.68,0:00:36.03,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}TAHAN{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:36.03,0:00:36.38,Default,,0,0,0,,{\c&H00D4FF&}TAHAN{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}GATAL{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:36.38,0:00:36.73,Default,,0,0,0,,{\c&H00D4FF&}TAHAN{\c} {\c&H00D4FF&}GATAL{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}ATAU{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:36.73,0:00:45.00,Default,,0,0,0,,{\c&H00D4FF&}TAHAN{\c} {\c&H00D4FF&}GATAL{\c} ATAU {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}MUNDUR?{\c}{\fscx100\fscy100}
+Dialogue: 1,0:00:00.00,0:00:01.96,HUD,,0,0,0,,GATAL: 0/7
+Dialogue: 1,0:00:01.96,0:00:10.34,HUD,,0,0,0,,GATAL: 1/7
+Dialogue: 1,0:00:10.34,0:00:28.30,HUD,,0,0,0,,GATAL: 2/7
+Dialogue: 1,0:00:28.30,0:00:31.60,HUD,,0,0,0,,GATAL: 4/7
+Dialogue: 1,0:00:31.60,0:00:35.90,HUD,,0,0,0,,GATAL: 6/7
+Dialogue: 1,0:00:35.90,0:00:45.14,HUD,,0,0,0,,GATAL: 7/7
+Dialogue: 2,0:00:01.96,0:00:03.50,Popup,,0,0,0,,KAKI KIRI TERDETEKSI! +1 GATAL
+Dialogue: 2,0:00:10.34,0:00:11.80,Popup,,0,0,0,,KAKI KIRI LAGI! +1 GATAL
+Dialogue: 2,0:00:17.10,0:00:18.50,Popup,,0,0,0,,KAKI KANAN AMAN
+Dialogue: 2,0:00:21.32,0:00:22.51,Popup,,0,0,0,,TAP 2X = BEBAS GATAL
+Dialogue: 2,0:00:25.50,0:00:27.00,Popup,,0,0,0,,KAKI KIRI! +1 GATAL
+Dialogue: 2,0:00:28.30,0:00:29.80,Popup,,0,0,0,,KAKI KIRI! +1 GATAL
+Dialogue: 2,0:00:31.60,0:00:33.10,Popup,,0,0,0,,KAKI KIRI! +1 GATAL
+Dialogue: 2,0:00:33.60,0:00:35.10,Popup,,0,0,0,,KAKI KIRI! +1 GATAL
+Dialogue: 2,0:00:35.90,0:00:37.50,Popup,,0,0,0,,GATAL MAKSIMUM 7/7
