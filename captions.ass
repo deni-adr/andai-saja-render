@@ -12,47 +12,31 @@ Style: Popup,Montserrat ExtraBold,34,&H000000FF&,&H000000FF&,&H00000000,&H000000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.35,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}1{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:00.35,0:00:00.70,Default,,0,0,0,,1 {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}MEONG{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:00.70,0:00:01.05,Default,,0,0,0,,1 {\c&H00D4FF&}MEONG{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:01.05,0:00:01.40,Default,,0,0,0,,1 {\c&H00D4FF&}MEONG{\c} = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H000000FF&}BAHAYA{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:01.40,0:00:05.50,Default,,0,0,0,,1 {\c&H00D4FF&}MEONG{\c} = {\c&H000000FF&}BAHAYA{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KOTA{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:05.82,0:00:06.17,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}LEBIH{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:06.17,0:00:06.52,Default,,0,0,0,,LEBIH {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KERAS{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:06.52,0:00:06.87,Default,,0,0,0,,LEBIH {\c&H00D4FF&}KERAS{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}DARI{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:06.87,0:00:11.26,Default,,0,0,0,,LEBIH {\c&H00D4FF&}KERAS{\c} DARI {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KNALPOT{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:11.48,0:00:11.83,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}JANGAN{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:11.83,0:00:12.18,Default,,0,0,0,,{\c&H00D4FF&}JANGAN{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}BIKIN{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:12.18,0:00:17.54,Default,,0,0,0,,{\c&H00D4FF&}JANGAN{\c} BIKIN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}NGEONG{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:17.90,0:00:18.25,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}GELOMBANG{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:18.25,0:00:23.32,Default,,0,0,0,,{\c&H00D4FF&}GELOMBANG{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}PERUSAK{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:23.70,0:00:24.05,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}EKOR{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:24.05,0:00:24.40,Default,,0,0,0,,EKOR {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}KEINJAK{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:24.40,0:00:24.75,Default,,0,0,0,,EKOR {\c&H00D4FF&}KEINJAK{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:24.75,0:00:30.06,Default,,0,0,0,,EKOR {\c&H00D4FF&}KEINJAK{\c} = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H000000FF&}BENCANA{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:30.44,0:00:30.79,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}LIKE{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:30.79,0:00:31.14,Default,,0,0,0,,{\c&H00D4FF&}LIKE{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}&{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:31.14,0:00:31.49,Default,,0,0,0,,{\c&H00D4FF&}LIKE{\c} & {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}SUB{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:31.49,0:00:31.84,Default,,0,0,0,,{\c&H00D4FF&}LIKE{\c} & {\c&H00D4FF&}SUB{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:31.84,0:00:36.38,Default,,0,0,0,,{\c&H00D4FF&}LIKE{\c} & {\c&H00D4FF&}SUB{\c} = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}EAR-SHIELD{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:36.72,0:00:37.07,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}MEONGNYA{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:37.07,0:00:42.44,Default,,0,0,0,,{\c&H00D4FF&}MEONGNYA{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}MENYELAMATKAN{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:42.78,0:00:43.13,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}PELIHARA{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:43.13,0:00:43.48,Default,,0,0,0,,{\c&H00D4FF&}PELIHARA{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}ATAU{\c}{\fscx100\fscy100}
-Dialogue: 0,0:00:43.48,0:00:49.94,Default,,0,0,0,,{\c&H00D4FF&}PELIHARA{\c} ATAU {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}HINDARI?{\c}{\fscx100\fscy100}
-Dialogue: 1,0:00:00.00,0:00:05.50,HUD,,0,0,0,,RESONANSI MEONG: 90%
-Dialogue: 1,0:00:05.82,0:00:11.26,HUD,,0,0,0,,RESONANSI MEONG: 10%
-Dialogue: 1,0:00:11.48,0:00:17.54,HUD,,0,0,0,,RESONANSI MEONG: 25%
-Dialogue: 1,0:00:17.90,0:00:23.32,HUD,,0,0,0,,RESONANSI MEONG: 45%
-Dialogue: 1,0:00:23.70,0:00:30.06,HUD,,0,0,0,,RESONANSI MEONG: 75%
-Dialogue: 1,0:00:30.44,0:00:36.38,HUD,,0,0,0,,RESONANSI MEONG: 80%
-Dialogue: 1,0:00:36.72,0:00:42.44,HUD,,0,0,0,,RESONANSI MEONG: 100%
-Dialogue: 1,0:00:42.78,0:00:50.21,HUD,,0,0,0,,RESONANSI MEONG: 90%
-Dialogue: 2,0:00:01.44,0:00:02.90,Popup,,0,0,0,,MEONG! RESONANSI 90%
-Dialogue: 2,0:00:08.92,0:00:10.20,Popup,,0,0,0,,MEONG MANJA! +10%
-Dialogue: 2,0:00:13.24,0:00:14.50,Popup,,0,0,0,,MEONG! +25%
-Dialogue: 2,0:00:19.02,0:00:20.50,Popup,,0,0,0,,MEONG PANJANG! +45%
-Dialogue: 2,0:00:28.08,0:00:29.60,Popup,,0,0,0,,MEOOONG!! +75%
-Dialogue: 2,0:00:33.42,0:00:35.00,Popup,,0,0,0,,EAR-SHIELD 10s AKTIF!
-Dialogue: 2,0:00:38.30,0:00:40.00,Popup,,0,0,0,,MEONG 100%!!
-Dialogue: 2,0:00:47.74,0:00:49.00,Popup,,0,0,0,,LOOP! METER NAIK LAGI
+Dialogue: 0,0:00:00.00,0:00:00.35,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}BOHONG{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:00.35,0:00:00.70,Default,,0,0,0,,{\c&H00D4FF&}BOHONG{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:00.70,0:00:03.04,Default,,0,0,0,,{\c&H00D4FF&}BOHONG{\c} = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}HILANG!{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:03.26,0:00:03.61,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}1{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:03.61,0:00:03.96,Default,,0,0,0,,1 {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}BOHONG{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:03.96,0:00:04.31,Default,,0,0,0,,1 {\c&H00D4FF&}BOHONG{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:04.31,0:00:04.66,Default,,0,0,0,,1 {\c&H00D4FF&}BOHONG{\c} = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}-10%{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:04.66,0:00:09.46,Default,,0,0,0,,1 {\c&H00D4FF&}BOHONG{\c} = -10% {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}UKURAN{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:09.78,0:00:10.13,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}BOHONG{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:10.13,0:00:10.48,Default,,0,0,0,,{\c&H00D4FF&}BOHONG{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}DEMI{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:10.48,0:00:10.83,Default,,0,0,0,,{\c&H00D4FF&}BOHONG{\c} DEMI {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}SELAMATKAN{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:10.83,0:00:14.40,Default,,0,0,0,,{\c&H00D4FF&}BOHONG{\c} DEMI SELAMATKAN {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}ADIK!{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:14.70,0:00:15.05,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}JUJUR{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:15.05,0:00:15.40,Default,,0,0,0,,JUJUR {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}={\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:15.40,0:00:15.75,Default,,0,0,0,,JUJUR = {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}BOHONG{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:15.75,0:00:18.48,Default,,0,0,0,,JUJUR = {\c&H00D4FF&}BOHONG{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}TERBESAR!{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:18.48,0:00:18.83,Default,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}SELAMAT{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:18.83,0:00:19.18,Default,,0,0,0,,{\c&H00D4FF&}SELAMAT{\c} {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}ATAU{\c}{\fscx100\fscy100}
+Dialogue: 0,0:00:19.18,0:00:21.88,Default,,0,0,0,,{\c&H00D4FF&}SELAMAT{\c} ATAU {\fscx80\fscy80\t(0,120,\fscx100\fscy100)}{\c&H00D4FF&}HILANG?{\c}{\fscx100\fscy100}
+Dialogue: 1,0:00:00.00,0:00:03.04,HUD,,0,0,0,,UKURAN: 10% | 00:59
+Dialogue: 1,0:00:03.26,0:00:09.46,HUD,,0,0,0,,UKURAN: 100% -> 80% | 00:59
+Dialogue: 1,0:00:09.78,0:00:14.40,HUD,,0,0,0,,UKURAN: 20% -> 10% | 00:59
+Dialogue: 1,0:00:14.70,0:00:18.48,HUD,,0,0,0,,UKURAN: 1% [KRITIS] | 00:59
+Dialogue: 1,0:00:18.48,0:00:21.88,HUD,,0,0,0,,UKURAN: 1% | 00:01...
+Dialogue: 2,0:00:02.00,0:00:03.04,Popup,,0,0,0,,SUBSCRIBE KALAU KAMU\NTIDAK PERNAH BOHONG!
+Dialogue: 2,0:00:07.90,0:00:09.46,Popup,,0,0,0,,LIKE KALAU PERNAH BOHONG\N'BENTAR SAMPAI'!
+Dialogue: 2,0:00:12.86,0:00:14.40,Popup,,0,0,0,,KOMEN: BOHONG APA\NMINGGU INI? JUJUR!
+Dialogue: 2,0:00:20.82,0:00:21.70,Popup,,0,0,0,,KOMEN: A. SELAMAT | B. HILANG\N+ SUBSCRIBE!
